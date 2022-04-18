@@ -58,21 +58,25 @@ Branch를 생성하기 전 Issue를 먼저 작성한다. Issue 작성 후 생성
 
 ## 1.4.1. Commit Rule
 
-`<Prefix>: <Description>-<Issue_Number>`
+- feat : 새로운 기능 추가
+- fix : 버그 수정
+- docs : 문서 관련
+- style : 스타일 변경 (포매팅 수정, 들여쓰기 추가, …)
+- refactor : 코드 리팩토링
+- test : 테스트 관련 코드
+- build : 빌드 관련 파일 수정
+- ci : CI 설정 파일 수정
+- perf : 성능 개선
+- chore : 그 외 자잘한 수정
 
-- fix : 버그, 오류 해결
-- feat : 새로운 기능 구현
-- docs : README나 WIKI 등의 문서 개정
-- refactor : 내부 로직은 변경 하지 않고 기존의 코드를 개선하는 리팩토링 시
-- chore : 그 이외의 잡일/ 버전 코드 수정, 패키지 구조 변경, 파일 이동, 가독성이나 변수명, reformat 등
-- ui : 레이아웃 코드만 추가되거나 수정되었을 시
-- test : 테스트 코드 추가
+`<Prefix>: <Description>`
+
 
 ## 1.4.2. Commit Example
 
 ```
-feat: room DB 기반 작업 추가-#7
-docs: 리드미 파일에 개발자 추가-#24
+feat: room DB 기반 작업 추가
+docs: 리드미 파일에 개발자 추가
 ```
 
 # 1.5. Pull Request
