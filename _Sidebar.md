@@ -17,3 +17,4 @@
 
 ## 📔 Daily Scrum
 [2022-04-19](https://github.com/jminie-o8o/sidedish/wiki/2022-04-19)
+[2022-04-20]()
