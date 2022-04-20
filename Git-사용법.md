@@ -84,15 +84,13 @@ docs: 리드미 파일에 개발자 추가
 Pull Request는 아래 양식으로 요청을 보낸다.
 
 ```
-## Issue
-- close #ISSUE_NUMBER
+### 📙 작업 내역
 
-## Overview (Required)
-- 
+- [x] 상품 목록 조회 API 개발
+  - [x] Swagger 적용
 
-## Links
--
+### 📘 작업 유형
 
-## Screenshot
+- 기능 개발
 
 ```
