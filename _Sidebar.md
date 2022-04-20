@@ -13,7 +13,7 @@
 ## 📝  프로젝트 설계
 
 [DB Schema]()  
-[API 문서]()
+[API 문서](https://github.com/jminie-o8o/sidedish/wiki/API-%EC%84%A4%EA%B3%84)
 
 ## 📔 Daily Scrum
 [2022-04-18](https://github.com/jminie-o8o/sidedish/wiki/2022-04-18)  
