@@ -18,3 +18,7 @@
 ## 📔 Daily Scrum
 [2022-04-18](https://github.com/jminie-o8o/sidedish/wiki/2022-04-18)  
 [2022-04-19](https://github.com/jminie-o8o/sidedish/wiki/2022-04-19)
+
+## 💬 회의록
+[2022.04.19(화)]()  
+[2022.04.21(목)]()  
