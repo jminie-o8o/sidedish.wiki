@@ -138,7 +138,7 @@ productId = 1
 
 ##### 성공 - 204 created
 
-없음
+- 없음
 
 ##### 실패 - 400 bad request
 
