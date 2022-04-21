@@ -136,7 +136,7 @@ productId = 1
 
 #### 📄  응답
 
-##### 성공 - 201 created
+##### 성공 - 204 created
 
 없음
 
@@ -145,9 +145,7 @@ productId = 1
 - errorResponse에 담아서 보낸다
 
 ```json
-{  
-    "errorCode": 400,  
-    "erorrName": "BAD_REQUEST",
+{
     "errorMessage": "재고 수량이 부족합니다."
 }  
 ```
