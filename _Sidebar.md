@@ -20,5 +20,5 @@
 [2022-04-19](https://github.com/jminie-o8o/sidedish/wiki/2022-04-19)
 
 ## 💬 회의록
-[2022.04.19(화)]()  
-[2022.04.21(목)]()  
+[2022.04.19(화)](https://github.com/jminie-o8o/sidedish/wiki/2022.04.19(%ED%99%94))  
+[2022.04.21(목)](https://github.com/jminie-o8o/sidedish/wiki/2022.04.21(%EB%AA%A9))  
