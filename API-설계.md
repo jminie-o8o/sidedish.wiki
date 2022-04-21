@@ -1,5 +1,8 @@
 # API 설계
 
+## Swagger 주소
+[Swagger API 명세서](http://3.38.224.138:8080/swagger-ui/index.html#/)
+
 ## 카테고리 목록 조회
 
 ### GET /categories
@@ -96,20 +99,20 @@ productId = 1
         {  
             "imageId": 4,  
             "imageURL": "~~~",  
-            "representYn": true,  
+            "representYn": false,  
             "sequence": 1  
         },  
         {  
             "imageId": 5,  
             "imageURL": "~~~",  
             "representYn": false,  
-            "sequence": 1  
+            "sequence": 2  
         },  
         {  
             "imageId": 6,  
             "imageURL": "~~~",  
             "representYn": false,  
-            "sequence": 2  
+            "sequence": 3  
         }
     ],
     "price": 30000,  
