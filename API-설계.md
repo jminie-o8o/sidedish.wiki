@@ -84,7 +84,14 @@ productId = 1
     "productId": 1,  
     "productName": "오리주물럭",  
     "description": "맛 좋은 오리주물럭입니다.",  
-    "representImageURL": "~~~",  
+    "representImages": [  
+        {  
+            "imageId": 1,  
+            "imageURL": "~~~",  
+            "representYn": true,  
+            "sequence": 1
+        }
+    ],
     "detailImages": [  
         {  
             "imageId": 4,  
