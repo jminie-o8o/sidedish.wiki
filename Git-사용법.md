@@ -94,3 +94,13 @@ Pull Request는 아래 양식으로 요청을 보낸다.
 - 기능 개발
 
 ```
+
+# 1.6 PR 작업 순서
+
+<img width="836" alt="image" src="https://user-images.githubusercontent.com/45728407/164607432-b92325a1-c0ab-436e-828b-9e95bfdf218d.png">
+
+1. Codesquad 의 `team-28` -> 스타크 `team-28` `fetch`
+2. 각 브랜치를 rebase
+    - Android 는 `develop_android` 를 `team-28` 로 리베이스
+    - Backend 는 `develop_backend` 를 `team-28` 로 리베이스
+3. 각 브랜치 -> Codesquad 의 `team-28` PR 요청
