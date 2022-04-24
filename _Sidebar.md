@@ -12,7 +12,7 @@
 
 ## 📝  프로젝트 설계
 
-[DB Schema]()  
+[DB Schema](https://dbdiagram.io/d/625d61822514c979034b5a37)  
 [API 문서](https://github.com/jminie-o8o/sidedish/wiki/API-%EC%84%A4%EA%B3%84)
 
 ## 📔 Daily Scrum
